@@ -1,2 +1,2 @@
-# PLanify-
+# Planify
 A convenient Web Planner
