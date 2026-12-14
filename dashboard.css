@@ -4,6 +4,7 @@ body{
     padding: 0;
     display: flex;
     align-items: flex-start;
+    font-family: 'Quicksand', sans-serif;
 }
 
 /* Main layout */
@@ -77,90 +78,88 @@ body{
     font-size: 20px;
 }
 
-/* Main content */
+/* Right side container */
 .main-content {
-    display: flex;
-    flex: 1;
-    flex-direction: column;
-    margin-left: 40px;
-    margin-top: 40px;
-    font-family: 'Quicksand', sans-serif;
-    border: 2px solid red;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  gap: 60px; /* Clean space between top header and 3 cards */
 }
 
-.main-content p{
-    margin-top: 1px;
-    margin-left: 30px;
+/* Top header row: Welcome left, Date far right */
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
 }
 
+.welcome-text h1 {
+  margin: 0 0 8px 0;
+}
+
+.welcome-text p {
+  margin: 0 0 0 5px;
+}
+
+/* Date styling */
 #date {
-    color: #718072;
-    font-size: 20px;
-    margin-bottom: 25px;
-    margin-right: 30px;
-    margin-top: 80px;
-    border-radius: 30px;
-    background-color: rgb(235, 235, 229);
-    padding: 10px 20px;
-    border: 2px solid red;
+  color: #718072;
+  font-size: 18px;
+  margin: 0;
+  background-color: rgb(235, 235, 224);
+  padding: 10px 20px;
+  border-radius: 20px;
+  white-space: nowrap;
 }
 
-/*Feature cards*/
-.feature-section {
-    margin-top: 300px;
-    margin-right: 30px;
-    margin-left: 30px;
-    border: 2px solid red;
+/* 3 Feature Cards Row */
+.feature-cards {
+  display: flex;
+  gap: 24px;
+  width: 100%;
 }
 
-.feature-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 20px;
+.card {
+  flex: 1; /* Makes all 3 cards fit evenly without overflowing right */
+  background-color:  rgb(246, 250, 242);
+  padding: 30px 20px;
+  min-height: 200px;
+  border-radius: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
 }
 
-.feature-card {
-    background: #FFFFFF;
-    border: 1px solid #D9E9FF;
-    border-radius: 16px;
-    padding: 24px 20px;
-    text-align: center;
-    box-shadow: 0 6px 20px rgba(11, 17, 85, 0.05);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+.card a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #637B68;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 50%;
+    font-weight: bold;
 }
 
-.feature-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 14px 28px rgba(25, 80, 150, 0.12);
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
 }
 
-.feature-card h3 {
-    font-size: 19px;
-    font-weight: 700;
-    color: #0B1155;
-    margin: 14px 0 6px;
-}
-
-/* Responsive adjustments */
-@media (max-width: 1050px) {
-    .feature-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .highlights {
-        grid-template-columns: 1fr;
-    }
-}
-
-@media (max-width: 650px) {
-    .hero {
+/* Smaller screens */
+@media (max-width: 800px) {
+    .top-section {
         flex-direction: column;
-        text-align: center;
-        gap: 25px;
     }
-    .feature-grid {
+
+    .feature-cards {
         grid-template-columns: 1fr;
     }
 }
+
 
 
 

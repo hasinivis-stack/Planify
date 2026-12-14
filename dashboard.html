@@ -14,65 +14,62 @@
     </head>
 
     <body>
-       <!--Menubar-->
-       <div class="dashboard">
-       <aside class="menubar">
-        <div class="logo">
-            <img src="Images\Logo.png" alt="Planify Logo">
-        </div>
+  <div class="dashboard">
+    
+    <!-- LEFT SIDEBAR -->
+    <aside class="menubar">
+      <div class="logo">
+        <img src="Images/Logo.png" alt="Planify Logo">
+      </div>
 
-        <nav class="menu-items">
-            <a href="dashboard.html" class="menu-object">Dashboard</a>
-            <a href="tasks.html" class="menu-object">To-Do List</a>
-            <a href="calendar.html" class="menu-object">Month Planner</a>
-            <a href="settings.html" class="menu-object">Focus-Time</a>
-        </nav>
+      <nav class="menu-items">
+        <a href="dashboard.html" class="menu-object">Dashboard</a>
+        <a href="tasks.html" class="menu-object">To-Do List</a>
+        <a href="calendar.html" class="menu-object">Month Planner</a>
+        <a href="settings.html" class="menu-object">Focus-Time</a>
+      </nav>
 
-         <div class="sidebar-bottom">
-            <p>You've got this! ♡</p>
-        </div>
-        </aside>
-        </div>
+      <div class="sidebar-bottom">
+        <p>You've got this! ♡</p>
+      </div>
+    </aside>
 
-            <!-- Main dashboard content -->
+    <!-- RIGHT MAIN AREA -->
     <main class="main-content">
-        <h1>Welcome to Planify!</h1>
-        <p>Let's plan, focus and grow today.</p>
+      
+      <!-- Top Row: Welcome on left, Date on far right -->
+      <div class="top-section">
+        <div class="welcome-text">
+          <h1>Welcome to Planify!</h1>
+          <p>Let's plan, focus and grow today.</p>
+        </div>
+        <p id="date"></p>
+      </div>
+
+      <!-- Bottom Row: 3 Feature Cards -->
+      <div class="feature-cards">
+        <div class="card">
+          <h2>To-Do List</h2>
+          <p>Add, check and stay on track.</p>
+          <a href="todo.html">→</a>
+        </div>
+
+        <div class="card">
+          <h2>Month Planner</h2>
+          <p>Plan your month and stay organized.</p>
+          <a href="month.html">→</a>
+        </div>
+
+        <div class="card">
+          <h2>Focus Timer</h2>
+          <p>Block distractions and boost productivity.</p>
+          <a href="focus.html">→</a>
+        </div>
+      </div>
+
     </main>
 
-    <!-- date-->
-     <p id="date"></p>
+  </div>
 
-     <!-- features box-->
-      <section class="feature-section">
-
-        <div class="feature-grid">
-
-            <!-- To-Do List -->
-            <article class="feature-card">
-                
-                <h3>To-Do List</h3>
-                <p>Add, check and stay on track</p>
-
-            </article>
-
-            <!-- Month Planner -->
-            <article class="feature-card">
-                <h3>Month Planner</h3>
-                <p>Plan your month and stay organized</p>
-
-            </article>
-<!-- Focus-Time -->
-            <article class="feature-card">
-                <h3>Focus-Time</h3>
-                <p>Set focus sessions and boost productivity</p>
-
-            </article>
-
-        </div>
-    </section>
-
-       
-<script src="dashboard.js"></script> 
-    </body>
-</html>
+  <script src="dashboard.js"></script>
+</body>
