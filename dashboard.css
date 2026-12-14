@@ -1,10 +1,17 @@
 body{
-    background-color: rgb(215, 240, 222);
+    background-color: rgb(215, 240, 222); 
     margin: 0;
     padding: 0;
     display: flex;
     align-items: flex-start;
     font-family: 'Quicksand', sans-serif;
+
+    /*Background*/
+  background-image: url('Images/Background.png');
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 /* Main layout */
@@ -68,7 +75,7 @@ body{
 
 /* Selected menu item */
 .menu-object.active {
-    background-color: #DDE5D2;
+    background-color: rgb(214, 219, 198)
 }
 
 /* Bottom message */
@@ -87,6 +94,7 @@ body{
   flex-direction: column;
   padding: 40px;
   gap: 60px; /* Clean space between top header and 3 cards */
+
 }
 
 /* Top header row: Welcome left, Date far right */
@@ -109,7 +117,6 @@ body{
 #date {
   color: #718072;
   font-size: 18px;
-  margin: 0;
   background-color: rgb(235, 235, 224);
   padding: 10px 20px;
   border-radius: 20px;
