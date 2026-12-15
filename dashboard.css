@@ -94,7 +94,6 @@ body{
   flex-direction: column;
   padding: 40px;
   gap: 60px; /* Clean space between top header and 3 cards */
-
 }
 
 /* Top header row: Welcome left, Date far right */

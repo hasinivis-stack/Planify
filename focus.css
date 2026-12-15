@@ -18,6 +18,7 @@ body{
 .dashboard {
     display: flex;
     min-height: 100vh;
+    width: 100%;
 }
 
 /* Sidebar */
@@ -87,55 +88,26 @@ body{
     font-size: 20px;
 }
 
-/* Right side container */
-.main-content {
-  flex: 1;
+/* Main Content */
+    .main {
+  flex: 1;                 
   display: flex;
   flex-direction: column;
-  padding: 40px;
-  gap: 60px; /* Clean space between top header and 3 cards */
-
+  align-items: center;     
+  text-align: center;     
 }
 
-/* Top header row: Welcome left, Date far right */
-.top-section {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  width: 100%;
-}
+    h1 {
+      font-size: 40px;
+      margin-top: 70px;
+      font-family: 'Quicksand', sans-serif;
+      color: #35483B;
+    }
 
-
-.top-section {
-    position: relative;
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    width: 100%;
-    margin-bottom: 40px;
-}
-
-.welcome-text {
-    width: 100%;
-    text-align: center;
-    margin-left: 600px;
-}
-
-.welcome-text h1 {
-    text-align: center;
-}
-
-.welcome-text p {
-    text-align: center;
-}
-
-/* Date styling */
-#date {
-  color: #718072;
-  font-size: 18px;
-  background-color: rgb(227, 232, 217);
-  padding: 10px 20px;
-  border-radius: 20px;
-  white-space: nowrap;
-  margin-left: 600px;
-}
+    .subtitle {
+      margin-top: 2px;
+      color: #35483B;
+      font-size: 20px;
+      font-family: 'Quicksand', sans-serif;
+      
+    }
