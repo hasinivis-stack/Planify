@@ -111,3 +111,362 @@ body{
       font-family: 'Quicksand', sans-serif;
       
     }
+
+    .timer-area {
+    width: 100%;
+
+    margin-top: 63px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 67px;
+
+    position: relative;
+
+    z-index: 3;
+}
+
+
+/* =========================================
+   CARDS
+========================================= */
+
+.settings-card,
+.progress-card {
+    width: 345px;
+    height: 294px;
+
+    background: rgba(255,255,255,0.65);
+
+    border-radius: 27px;
+
+    padding: 28px 25px;
+
+    box-shadow:
+        0 12px 30px rgba(73, 100, 85, 0.06);
+}
+
+
+/* ---------- Card title ---------- */
+
+.card-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-bottom: 27px;
+}
+
+.card-title h3 {
+    font-size: 20px;
+
+    font-weight: 800;
+
+    color: #40594f;
+}
+
+.title-icon {
+    font-size: 27px;
+
+    color: #4e6b5d;
+}
+
+
+/* =========================================
+   SETTINGS
+========================================= */
+
+.settings-card label {
+    display: block;
+
+    font-size: 16px;
+
+    margin-bottom: 11px;
+
+    color: #4b6259;
+
+    font-weight: 600;
+}
+
+/* Duration */
+
+.duration-label {
+    margin-top: 27px;
+}
+
+.duration-control {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 7px;
+}
+
+.duration-control button {
+    width: 50px;
+    height: 50px;
+
+    border-radius: 50%;
+
+    background: #eef1e7;
+
+    font-size: 30px;
+
+    color: #526b60;
+
+    transition: 0.2s;
+}
+
+.duration-control button:hover {
+    background: #dde8dc;
+}
+
+.duration-control span {
+    font-size: 18px;
+
+    color: #52635b;
+}
+
+.duration-control strong {
+    font-size: 19px;
+}
+
+/* =========================================
+   TIMER
+========================================= */
+
+.timer-section {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+}
+
+
+/* Circular timer */
+
+.timer-circle {
+    width: 326px;
+    height: 326px;
+
+    border-radius: 50%;
+
+    background:
+        conic-gradient(
+            #5e8875 0deg,
+            #5e8875 85deg,
+            #d9e7d8 85deg,
+            #d9e7d8 360deg
+        );
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    box-shadow:
+        0 8px 20px rgba(76, 103, 87, 0.05);
+}
+
+
+.timer-inner {
+    width: 295px;
+    height: 295px;
+
+    border-radius: 50%;
+
+    background: #f2f5e9;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #3f5c51;
+}
+
+
+.tomato {
+    font-size: 34px;
+
+    margin-bottom: 6px;
+}
+
+
+#timer {
+    font-size: 61px;
+
+    line-height: 1;
+
+    font-weight: 800;
+
+    letter-spacing: -2px;
+}
+
+
+#sessionName {
+    margin-top: 17px;
+
+    font-size: 18px;
+
+    color: #536960;
+}
+
+
+/* =========================================
+   TIMER BUTTONS
+========================================= */
+
+.timer-buttons {
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+    margin-top: 30px;
+}
+
+.start-btn {
+    width: 176px;
+    height: 72px;
+
+    border-radius: 40px;
+
+    background: #4e6e5f;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 17px;
+
+    font-size: 19px;
+
+    font-weight: 700;
+
+    box-shadow:
+        0 7px 15px rgba(69, 98, 82, 0.15);
+
+    transition: 0.2s;
+}
+
+.start-btn:hover {
+    transform: translateY(-2px);
+
+    background: #456456;
+}
+
+.start-btn span:first-child {
+    font-size: 22px;
+}
+
+
+.reset-btn {
+    width: 62px;
+    height: 62px;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,0.55);
+
+    color: #4d6a5d;
+
+    font-size: 32px;
+
+    box-shadow:
+        0 4px 12px rgba(72, 96, 82, 0.06);
+
+    transition: 0.2s;
+}
+
+.reset-btn:hover {
+    transform: rotate(-40deg);
+}
+
+
+/* =========================================
+   PROGRESS CARD
+========================================= */
+
+.progress-card {
+    text-align: center;
+
+    padding-top: 28px;
+}
+
+.progress-card .card-title {
+    text-align: left;
+}
+
+.sessions-number {
+    font-size: 61px;
+
+    font-weight: 800;
+
+    line-height: 1;
+
+    color: #415f53;
+
+    margin-top: 3px;
+}
+
+.progress-card > p {
+    margin-top: 10px;
+
+    font-size: 17px;
+
+    color: #5e7169;
+}
+
+.progress-line {
+    width: 100%;
+
+    height: 1px;
+
+    background: #dce4d7;
+
+    margin: 25px 0 21px;
+}
+
+.encouragement {
+    height: 55px;
+
+    border-radius: 30px;
+
+    background: #f0f3e8;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    color: #53645c;
+
+    font-size: 16px;
+}
+
+.encouragement span {
+    font-size: 25px;
+
+    color: #e5b94d;
+}
+
