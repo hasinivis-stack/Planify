@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Focus-Time | Planify</title>
+        <link rel="stylesheet" href="focus.css">
+        <link rel="icon" href="Images\Icon.png" type="image/x-icon">
+
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+  <div class="dashboard">
+    
+    <!-- LEFT SIDEBAR -->
+    <aside class="menubar">
+      <div class="logo">
+        <img src="Images/Logo.png" alt="Planify Logo">
+      </div>
+
+      <nav class="menu-items">
+        <a href="dashboard.html" class="menu-object ">Dashboard</a>
+        <a href="tasks.html" class="menu-object">To-Do List</a>
+        <a href="calendar.html" class="menu-object">Month Planner</a>
+        <a href="focus.html" class="menu-object active">Focus-Time</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <p>You've got this! ♡</p>
+      </div>
+    </aside>
+
+    <!-- RIGHT MAIN AREA -->
+    <main class="main-content">
+      
+      <!-- Top Row: Welcome on left, Date on far right -->
+      <div class="top-section">
+        <div class="welcome-text">
+          <h1>Focus Timer</h1>
+          <p>Stay focused, get more done!</p>
+        </div>
+        <p id="date"></p>
+      </div>
+
+      <!-- JavaScript -->
+  <script src="focus.js"></script>
+</body>
