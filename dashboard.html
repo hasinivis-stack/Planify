@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Dashboard | Planify</title>
+        <link rel="stylesheet" href="dashboard.css">
+        <link rel="icon" href="Images\Icon.png" type="image/x-icon">
+
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+  <div class="dashboard">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="menubar">
+      <div class="logo">
+        <img src="Images/Logo.png" alt="Planify Logo">
+      </div>
+
+      <nav class="menu-items">
+        <a href="dashboard.html" class="menu-object active">Dashboard</a>
+        <a href="tasks.html" class="menu-object">To-Do List</a>
+        <a href="calendar.html" class="menu-object">Month Planner</a>
+        <a href="focus.html" class="menu-object">Focus-Time</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <p>You've got this! ♡</p>
+      </div>
+    </aside>
+
+    <!-- RIGHT MAIN AREA -->
+    <main class="main-content">
+      
+      <!-- Top Row: Welcome on left, Date on far right -->
+      <div class="top-section">
+        <div class="welcome-text">
+          <h1>Welcome to Planify!</h1>
+          <p>Let's plan, focus and grow today.</p>
+        </div>
+        <p id="date"></p>
+      </div>
+      
+      <!-- Bottom Row: 3 Feature Cards -->
+      <div class="feature-cards">
+        <div class="card">
+            <img src="Images/To-Do list.png" alt="To-Do List Icon" class="card-icon">
+          <h2>To-Do List</h2>
+          <p>Add, check and stay on track.</p>
+          <a href="todo.html">→</a>
+        </div>
+
+        <div class="card">
+            <img src="Images/Month Planner.png" alt="Month Planner Icon" class="card-icon">
+          <h2>Month Planner</h2>
+          <p>Plan your month and stay organized.</p>
+          <a href="month.html">→</a>
+        </div>
+
+        <div class="card">
+            <img src="Images/Focus Timer.png" alt="Focus Timer Icon" class="card-icon">
+          <h2>Focus Timer</h2>
+          <p>Block distractions and boost productivity.</p>
+          <a href="focus.html">→</a>
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- Quote -->
+    <div class="quote-section">
+        <img src="Images/Quote.png" alt="Quote Icon" class="quote-icon">
+    </div>
+
+  <!-- JavaScript -->
+  <script src="dashboard.js"></script>
+</body>
