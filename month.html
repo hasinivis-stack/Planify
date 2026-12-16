@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Planify | Dashboard</title>
+
+    <link rel="stylesheet" href="style2.css">
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- LEFT SIDEBAR -->
+
+    <aside class="menubar">
+
+        <div class="logo">
+            <img src="Images/Logo.png" alt="Planify Logo">
+        </div>
+
+        <nav class="menu-items">
+
+            <a href="dashboard.html" class="menu-object active">
+                Dashboard
+            </a>
+
+            <a href="tasks.html" class="menu-object">
+                To-Do List
+            </a>
+
+            <a href="calendar.html" class="menu-object">
+                Month Planner
+            </a>
+
+            <a href="focus.html" class="menu-object">
+                Focus-Time
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>You've got this! ♡</p>
+        </div>
+
+    </aside>
+
+    <!-- MAIN DASHBOARD -->
+
+    <main class="dashboard-content">
+
+        <!-- TOP BAR -->
+
+        <header class="topbar">
+
+            <div class="date-chip" id="todayLabel"></div>
+
+        </header>
+
+        <!-- WELCOME SECTION -->
+
+        <section class="intro">
+
+            <h1 id="greeting">Good day! ✨</h1>
+            <p>A little planning goes a long way.</p>
+
+        </section>
+
+        <!-- MONTHLY CALENDAR -->
+
+        <section class="planner">
+
+            <div class="calendar-head">
+
+                <div class="month-controls">
+
+                    <button class="icon-btn" id="prevMonth">
+                        ‹
+                    </button>
+
+                    <h2 class="month-title" id="monthTitle"></h2>
+
+                    <button class="icon-btn" id="nextMonth">
+                        ›
+                    </button>
+
+                </div>
+
+                <button class="add-btn" id="addTaskBtn">
+                    ＋ Add task
+                </button>
+
+            </div>
+
+            <!-- WEEKDAYS -->
+
+            <div class="weekdays">
+
+                <div>Sun</div>
+                <div>Mon</div>
+                <div>Tue</div>
+                <div>Wed</div>
+                <div>Thu</div>
+                <div>Fri</div>
+                <div>Sat</div>
+
+            </div>
+
+            <!-- CALENDAR DATES -->
+
+            <div class="calendar-grid" id="calendarGrid"></div>
+
+            <p class="hint">
+                Click any date to add a task.
+                Your plans are saved automatically.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- ADD / EDIT TASK POPUP -->
+
+    <div class="modal-backdrop" id="modalBackdrop">
+
+        <section class="modal">
+
+            <div class="modal-top">
+
+                <h2 id="modalTitle">Add a task</h2>
+
+                <button class="close-btn" id="closeModal">
+                    ×
+                </button>
+
+            </div>
+
+            <form id="taskForm">
+
+                <!-- TASK NAME -->
+
+                <label class="field">
+
+                    <span>Task name</span>
+
+                    <input
+                        id="taskName"
+                        type="text"
+                        maxlength="80"
+                        placeholder="Enter your task..."
+                        required
+                    >
+
+                </label>
+
+                <!-- TASK DATE -->
+
+                <label class="field">
+
+                    <span>Date</span>
+
+                    <input
+                        id="taskDate"
+                        type="date"
+                        required
+                    >
+
+                </label>
+
+                <!-- NOTES -->
+
+                <label class="field">
+
+                    <span>Notes (optional)</span>
+
+                    <textarea
+                        id="taskNotes"
+                        placeholder="Add details..."
+                    ></textarea>
+
+                </label>
+
+                <!-- TASK COLOUR -->
+
+                <label class="field">
+
+                    <span>Colour</span>
+
+                    <select id="taskColor">
+
+                        <option value="green">Sage green</option>
+                        <option value="pink">Soft pink</option>
+                        <option value="blue">Soft blue</option>
+                        <option value="lilac">Lilac</option>
+                        <option value="gold">Warm yellow</option>
+
+                    </select>
+
+                </label>
+
+                <!-- POPUP BUTTONS -->
+
+                <div class="modal-actions">
+
+                    <button class="save-btn" type="submit">
+                        Save task
+                    </button>
+
+                    <button
+                        class="done-btn"
+                        type="button"
+                        id="doneTaskBtn"
+                        hidden
+                    >
+                        ✓ Mark as Done
+                    </button>
+
+                    <button
+                        class="delete-btn"
+                        type="button"
+                        id="deleteTaskBtn"
+                        hidden
+                    >
+                        Delete
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </div>
+
+</body>
+
+</html>
