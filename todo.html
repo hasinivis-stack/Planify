@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Planify - To Do List</title>
+    <title>Planify | To Do List</title>
     <link rel="stylesheet" href="todo.css">
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
@@ -12,25 +12,40 @@
 
 <div class="dashboard">
 
-    <!-- Sidebar -->
-    <aside class="sidebar">
+        <!-- LEFT SIDEBAR -->
 
-       <div class="logo">
-        <img src="Images/Logo.png" alt="Planify Logo">
-      </div>
+    <aside class="menubar">
 
-        <nav>
-            <a href="dashboard.html"> Dashboard</a>
-            <a href="todo.html" class="active"> To-Do List</a>
-            <a href="month.html"> Month Planner</a>
-            <a href="focus.html"> Focus Timer</a>
+        <div class="logo">
+            <img src="Images/Logo.png" alt="Planify Logo">
+        </div>
+
+        <nav class="menu-items">
+
+            <a href="dashboard.html" class="menu-object ">
+                Dashboard
+            </a>
+
+            <a href="tasks.html" class="menu-object">
+                To-Do List
+            </a>
+
+            <a href="calendar.html" class="menu-object active">
+                Month Planner
+            </a>
+
+            <a href="focus.html" class="menu-object">
+                Focus-Time
+            </a>
+
         </nav>
 
-        <p class="quote">
-            "A little progress each day adds up to big results."
-        </p>
+        <div class="sidebar-bottom">
+            <p>You've got this! ♡</p>
+        </div>
 
     </aside>
+
 
 
     <!-- Main Content -->
