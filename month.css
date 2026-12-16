@@ -16,6 +16,11 @@ body {
   color: var(--dark);
   background: linear-gradient(135deg, #e8eadf, #f4f0e6, #e6e9dd);
 }
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: #F3F3EA;
+    color: #35483B;
+}
 /* Sidebar */
 .menubar {
     position: fixed;
