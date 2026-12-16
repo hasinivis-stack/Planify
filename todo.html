@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planify - To Do List</title>
+    <link rel="stylesheet" href="todo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+       <div class="logo">
+        <img src="Images/Logo.png" alt="Planify Logo">
+      </div>
+
+        <nav>
+            <a href="dashboard.html"> Dashboard</a>
+            <a href="todo.html" class="active"> To-Do List</a>
+            <a href="month.html"> Month Planner</a>
+            <a href="focus.html"> Focus Timer</a>
+        </nav>
+
+        <p class="quote">
+            "A little progress each day adds up to big results."
+        </p>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <div class="top-section">
+            <div>
+                <h3>To-Do List</h3>
+                <h1>Get things done!</h1>
+                <p>Stay organised, one task at a time. ♡</p>
+            </div>
+
+            <div class="date" id="date"></div>
+        </div>
+
+
+        <!-- Add Task -->
+        <div class="task-input">
+
+            <input type="text" id="taskInput"
+                placeholder="Add a new task...">
+
+            <button onclick="addTask()">Add</button>
+
+        </div>
+
+
+        <!-- Filters -->
+        <div class="filters">
+
+            <button class="filter active" onclick="filterTasks('all', this)">All</button>
+
+            <button class="filter" onclick="filterTasks('pending', this)">Pending</button>
+
+            <button class="filter" onclick="filterTasks('completed', this)">Completed</button>
+
+        </div>
+
+
+        <!-- Task List -->
+        <div class="task-list" id="taskList"></div>
+
+    </main>
+
+</div>
+
+<script src="todo.js"></script>
+
+</body>
+</html>
