@@ -7,7 +7,6 @@ body{
     background-color: rgb(215, 240, 222); 
     margin: 0;
     padding: 0;
-    display: flex;
     align-items: flex-start;
     font-family: 'Quicksand', sans-serif;
 
@@ -182,20 +181,23 @@ body{
     transition: 0.3s;
 }
 
-/* Quote Section */
+/* =========================
+   QUOTE
+   ========================= */
+
 .quote-section {
-    width: 100%;
-    display: flex;
-    justify-content: flex-end;
-    margin-top: 10px;
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    width: min(450px, 30vw);
+    z-index: 5;
 }
 
 .quote-section img {
-    width: min(450px, 45%);
-    max-width: 100%;
+    display: block;
+    width: 100%;
     height: auto;
     border-radius: 25px;
-    display: block;
 }
 
 /* =========================================
@@ -323,18 +325,37 @@ body{
     }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 1100px) {
 
     .quote-section {
-        justify-content: center;
-        margin-top: 10px;
-    }
-
-    .quote-section img {
-        width: min(400px, 90%);
+        width: min(380px, 35vw);
+        right: 20px;
+        bottom: 20px;
     }
 }
 
+@media (max-width: 800px) {
+
+    .quote-section {
+        position: relative;
+        width: min(400px, 90%);
+        right: auto;
+        bottom: auto;
+        margin: 30px auto 20px;
+    }
+
+    .quote-section img {
+        width: 100%;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .quote-section {
+        width: 100%;
+        margin: 25px auto 10px;
+    }
+}
 
 
 
