@@ -19,7 +19,7 @@ body {
 .menubar {
     position: sticky;
     top: 0;
-    width: 245px;
+    width: 275px;
     min-height: 90vh;
     background-color:rgb(227, 232, 217);
     display: flex;

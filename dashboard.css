@@ -30,7 +30,7 @@ body{
 .menubar {
     position: sticky;
     top: 0;
-     width: 250px;
+     width: 275px;
     min-height: 100vh;
     background-color:rgb(227, 232, 217);
     display: flex;
@@ -185,205 +185,51 @@ body{
    QUOTE
    ========================= */
 
-.quote-section img {
- position: absolute;
-    bottom: 20px;
-    right: 20px;
-    width: 450px;
+.quote-section {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 0;
+}
+
+.quote-icon {
+    width: min(450px, 100%);
     height: auto;
     border-radius: 25px;
-    margin: 0;
-    object-fit: cover;
+    display: block;
 }
 
-/* =========================================
-   RESPONSIVE DESIGN
-   ========================================= */
-
-/* Tablets */
-@media (max-width: 1100px) {
-
-    .menubar {
-        width: 220px;
-    }
-
-    .main-content {
-        padding: 30px;
-        gap: 40px;
-    }
-
-    .feature-cards {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    #date {
-        margin-left: 0;
-    }
-}
-
-
-/* Small tablets / large phones */
-@media (max-width: 800px) {
-
-    .top-section {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 15px;
-    }
-
-    .feature-cards {
-        grid-template-columns: 1fr;
-    }
-
-    .quote-section img {
-        width: min(350px, 70vw);
-    }
-}
-
-
-/* Phones */
-@media (max-width: 700px) {
-
-    .dashboard {
-        flex-direction: column;
-    }
-
-    .menubar {
-        width: 100%;
-        min-height: auto;
-        height: auto;
-        position: relative;
-        padding: 15px;
-    }
-
-    .logo {
-        margin-bottom: 20px;
-    }
-
-    .menu-items {
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 8px;
-    }
-
-    .menu-object {
-        padding: 10px 14px;
-        font-size: 14px;
-    }
-
-    .sidebar-bottom {
-        display: none;
-    }
-
-    .main-content {
-        width: 100%;
-        padding: 25px 15px;
-        gap: 30px;
-    }
-
-    .top-section {
-        align-items: center;
-        text-align: center;
-        width: 100%;
-    }
-
-    .welcome-text h1 {
-        font-size: 28px;
-    }
-
-    .welcome-text p {
-        font-size: 15px;
-    }
-
-    #date {
-        margin: 0;
-        font-size: 15px;
-    }
-
-    .feature-cards {
-        width: 100%;
-        grid-template-columns: 1fr;
-        gap: 18px;
-    }
-
-    .card {
-        min-height: 180px;
-        padding: 25px 15px;
-    }
-
-    .card-icon {
-        width: 90px;
-    }
-
-    .quote-section img {
-        display: none;
-    }
-}
-
-@media (max-width: 1100px) {
-
-    .quote-section {
-        width: clamp(260px, 32vw, 360px);
-        right: 20px;
-        bottom: 20px;
-    }
-}
-
-@media (max-width: 700px) {
-
-    .quote-section {
-        position: relative;
-        width: min(400px, 90%);
-        right: auto;
-        bottom: auto;
-        margin: 20px auto;
-    }
-}
-
-@media (max-width: 800px) {
-
-    .quote-section {
-        position: relative;
-        width: min(400px, 90%);
-        right: auto;
-        bottom: auto;
-        margin: 30px auto 20px;
-    }
-
-    .quote-section img {
-        width: 100%;
-    }
-}
-
-@media (max-width: 500px) {
-
-    .quote-section {
-        width: 100%;
-        margin: 25px auto 10px;
-    }
-}
 
 /* =========================
-   RESPONSIVE QUOTE
+   TABLET / SMALL LAPTOP
    ========================= */
 
-.quote-section {
-    position: absolute;
-    right: 2vw;
-    bottom: 2vh;
+@media (max-width: 1100px) {
 
-    /* Automatically shrinks on smaller laptops */
-    width: clamp(260px, 32vw, 450px);
+    .quote-section {
+        justify-content: flex-end;
+    }
 
-    z-index: 10;
+    .quote-icon {
+        width: min(360px, 100%);
+    }
 }
 
-.quote-section img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 25px;
+
+/* =========================
+   MOBILE
+   ========================= */
+
+@media (max-width: 700px) {
+
+    .quote-section {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .quote-icon {
+        width: min(400px, 100%);
+    }
 }
 
 
