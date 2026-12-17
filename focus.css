@@ -26,7 +26,7 @@ body{
 .menubar {
     position: sticky;
     top: 0;
-    min-height: 90vh;
+    min-height: 100vh;
     background-color:rgb(227, 232, 217);
     display: flex;
     flex-direction: column;
@@ -98,7 +98,6 @@ body{
   align-items: center;     
   text-align: center; 
     min-width: 0;
-    width: 0;
     padding: 40px;    
 }
     .timer-area {
@@ -244,9 +243,8 @@ body{
 /* Circular timer */
 
 .timer-circle {
-    width: 326px;
-    height: 326px;
-
+     width: min(326px, 75vw);
+    height: min(326px, 75vw);
     border-radius: 50%;
 
     background:
@@ -268,8 +266,8 @@ body{
 
 
 .timer-inner {
-    width: 295px;
-    height: 295px;
+   width: calc(100% - 31px);
+    height: calc(100% - 31px);
 
     border-radius: 50%;
 
@@ -460,26 +458,27 @@ body{
 }
 
 
-/* Medium screens - laptops and tablets */
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
 
 @media (max-width: 1100px) {
 
-    .main-content {
-        padding: 25px;
+    .main {
+        padding: 30px;
     }
 
-    .feature-cards {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .timer-area {
+        grid-template-columns: 1fr;
+        justify-items: center;
     }
 
-    .timer-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .settings-card,
+    .progress-card {
+        width: min(350px, 90%);
     }
-
 }
 
-
-/* Small screens - phones */
 
 @media (max-width: 700px) {
 
@@ -489,40 +488,72 @@ body{
 
     .menubar {
         width: 100%;
-        height: auto;
         min-height: auto;
+        height: auto;
         position: relative;
+        padding: 15px;
     }
 
-    .menubar nav {
+    .logo {
+        margin-bottom: 20px;
+    }
+
+    .menu-items {
         flex-direction: row;
         flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
     }
 
-    .main-content {
+    .menu-object {
+        padding: 10px 14px;
+        font-size: 14px;
+    }
+
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .main {
         width: 100%;
-        padding: 20px;
+        padding: 25px 15px;
     }
 
-    .feature-cards {
+    .timer-area {
+        width: 100%;
         grid-template-columns: 1fr;
+        gap: 25px;
+        margin-top: 30px;
     }
 
-    .timer-container {
-        grid-template-columns: 1fr;
+    .settings-card,
+    .progress-card {
+        width: min(350px, 100%);
+        margin-left: 0;
     }
 
-    .top-section {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
+    .timer-circle {
+        width: min(326px, 75vw);
+        height: min(326px, 75vw);
     }
 
-    #date {
-        position: static;
-        margin: 15px auto;
+    .timer-inner {
+        width: calc(100% - 31px);
+        height: calc(100% - 31px);
     }
 
+    #timer {
+        font-size: clamp(42px, 12vw, 61px);
+    }
+
+    .timer-buttons {
+        gap: 15px;
+    }
+
+    .start-btn {
+        width: 150px;
+        height: 62px;
+    }
 }
 
 
