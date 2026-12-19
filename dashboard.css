@@ -41,6 +41,26 @@ body{
 
 }
 
+/* Hide sidebar */
+
+.dashboard.menu-hidden .menubar {
+    width: 0;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* Menu button */
+
+.menu-toggle {
+    background-color: #DDE5D2;
+    color: #35483B;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
 /* Logo */
 .logo {
     text-align: center;
@@ -171,9 +191,10 @@ body{
     text-decoration: none;
     background-color: #637B68;
     color: white;
-    padding: 8px 14px;
+    padding: 10px 14px;
     border-radius: 50%;
     font-weight: bold;
+    font-size: 23px;
 }
 
 .card:hover {
