@@ -10,6 +10,7 @@
 ---
 
 ## 📁 Repository Structure
+```text
 Directory structure:
 └── hasinivis-stack-planify/
     ├── README.md
@@ -33,7 +34,7 @@ Directory structure:
             ├── Static.yml
             ├── static.yml
             └── statics.yml
-
+```
 ---
 
 ## 👥 Contributors
