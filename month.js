@@ -20,9 +20,43 @@ let currentMonth = new Date(
   1
 );
 
-let tasks = JSON.parse(
-  localStorage.getItem("planifyTasks") || "[]"
-);
+const STORAGE_KEY = "planifyTasks";
+
+const BACKUP_KEY = "planifyTasksBackup";
+
+function loadTasks() {
+    try {
+        const savedTasks = localStorage.getItem(STORAGE_KEY);
+
+        if (savedTasks) {
+            const parsedTasks = JSON.parse(savedTasks);
+
+            if (Array.isArray(parsedTasks)) {
+                return parsedTasks;
+            }
+        }
+
+        // Recover from backup if main storage is empty or damaged
+        const backupTasks = localStorage.getItem(BACKUP_KEY);
+
+        if (backupTasks) {
+            const parsedBackup = JSON.parse(backupTasks);
+
+            if (Array.isArray(parsedBackup)) {
+                localStorage.setItem(STORAGE_KEY, backupTasks);
+                return parsedBackup;
+            }
+        }
+
+        return [];
+
+    } catch (error) {
+        console.error("Error loading tasks:", error);
+        return [];
+    }
+}
+
+let tasks = loadTasks();
 
 let editingId = null;
 
@@ -37,12 +71,19 @@ function formatDate(date) {
 
 // Save tasks
 function saveTasks() {
-  localStorage.setItem(
-    "planifyTasks",
-    JSON.stringify(tasks)
-  );
-}
+    try {
+        const taskData = JSON.stringify(tasks);
 
+        localStorage.setItem(STORAGE_KEY, taskData);
+        localStorage.setItem(BACKUP_KEY, taskData);
+
+        console.log("Planify tasks saved successfully! 💚");
+
+    } catch (error) {
+        console.error("Error saving tasks:", error);
+        alert("Unable to save tasks. Please check your browser storage.");
+    }
+}
 // Render calendar
 function renderCalendar() {
 

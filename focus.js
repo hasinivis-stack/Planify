@@ -1,22 +1,3 @@
-/* =========================================================
-   PLANIFY - FOCUS TIMER
-   =========================================================
-
-   Features:
-   ✓ Start / Pause timer
-   ✓ Reset timer
-   ✓ Increase time by 5 minutes
-   ✓ Decrease time by 5 minutes
-   ✓ Minimum 5 minutes
-   ✓ Maximum 60 minutes
-   ✓ Pomodoro / Short Break / Long Break
-   ✓ 10-second alarm when timer finishes
-   ✓ Counts completed sessions
-   ✓ Saves sessions using localStorage
-   ✓ Sessions survive page refresh
-   ✓ Sessions automatically reset on a new day
-   ========================================================= */
-
 
 /* =========================================================
    1. TIMER VARIABLES
