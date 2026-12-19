@@ -37,6 +37,16 @@ Directory structure:
 ```
 ---
 
+## How it works
+1.  Open the home page and tap Let’s Begin to reach the dashboard.
+2.  Use the sidebar or the three dashboard cards to move between tools.
+3.  In the To-Do List, type a task and press Add, tick it when done, and use the filters to focus on what is pending or finished.
+4.  In the Month Planner, browse months with the arrow buttons, click a date, and save a colour-coded task with optional notes. Click an existing task to edit it, mark it done or delete it.
+5.  In the Focus Timer, choose a mode, set a duration, press Start, and work until the alarm sounds. Each finished session adds to the day’s count.
+Because all data stays in the browser’s local storage, the planner works without signing in and keeps each person’s plans private to their device.
+
+---
+
 ## 👥 Contributors
 
 - **Hasini**
